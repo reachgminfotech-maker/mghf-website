@@ -161,7 +161,7 @@ function phero(k,o){const p=P[k];return `<section class="phero"><div class="wrap
  <h1>${p.name}</h1><p class="sub">${o.sub}</p><p class="lead">${o.lead}</p>
  <div class="btns" style="margin-top:28px"><button class="btn" data-apply="${p.name}">${o.cta||'Apply now'} ${A}</button><button class="btn ghost" ${o.cta2go?`data-scroll="${o.cta2go}"`:'data-apply'}>${o.cta2||'Talk to an expert'}</button></div>
  ${o.chips?`<div class="hero-points">${o.chips.map(c=>`<span>${ic('check')}${c}</span>`).join('')}</div>`:''}</div>
- <div class="visual"><div class="photo"><img src="assets/${o.img}" alt="${o.alt}" style="object-position:${o.pos||'center'}"></div>${o.chip?`<span class="chip-float">${ic(o.chipI||'check')}${o.chip}</span>`:''}<div class="calc-float">${calcCompact({amt:p.amt,yrs:p.yrs,type:p.name})}</div></div></div></section>`}
+ <div class="visual"><div class="photo"><img src="assets/${o.img}" alt="${o.alt}" style="object-position:${o.pos||'center'}"></div>${o.chip?`<span class="chip-float">${ic(o.chipI||'check')}${o.chip}</span>`:''}</div></div></section>`}
 const rateSec=(k,t,body,illus,cls='')=>`<section class="band ${cls}" id="rate"><div class="wrap"><div class="rate-top"><div class="stack reveal"><span class="tag">${t[0]}</span><h2>${t[1]}</h2></div><div class="stack reveal">${body}${illus?`<div class="illus">${ic('info')}<span>${illus}</span></div>`:''}</div></div><div class="reveal">${calcDetail({amt:P[k].amt,yrs:P[k].yrs,type:P[k].name})}</div></div></section>`;
 
 /* ---------- pages ---------- */
@@ -413,6 +413,15 @@ function render(){let r=(location.hash||'#home').slice(1)||'home';if(r==='produc
  app.innerHTML=html;document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('on',a.dataset.nav===navKey));
  document.title='MGHF · '+(byRoute[r]?P[byRoute[r]].name:PH[r]||TITLES[r]||'Home');
  if(document.getElementById('pxPanel'))setPx('hpl');
- bindAll(app);scrollTo({top:0,behavior:'instant'})}
+ bindAll(app);if(typeof setFab==='function')setFab(r);scrollTo({top:0,behavior:'instant'})}
+/* floating EMI calculator on internal pages */
+document.body.insertAdjacentHTML('beforeend',`<button class="emi-fab" id="emiFab" aria-controls="emiPanel" aria-expanded="false">${ic('calc')}<span>EMI calculator</span></button><aside class="emi-panel" id="emiPanel" aria-label="EMI calculator" aria-hidden="true"><button class="emi-x" id="emiX" aria-label="Close EMI calculator"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div id="emiBody"></div></aside>`);
+const fab=$('#emiFab'),ep=$('#emiPanel');
+const epSet=o=>{ep.classList.toggle('open',o);ep.setAttribute('aria-hidden',!o);fab.setAttribute('aria-expanded',o);fab.classList.toggle('hide',o)};
+fab.addEventListener('click',()=>epSet(true));$('#emiX').addEventListener('click',()=>epSet(false));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')epSet(false)});
+document.addEventListener('click',e=>{if(ep.classList.contains('open')&&!ep.contains(e.target)&&!fab.contains(e.target)&&!e.target.closest('.modal'))epSet(false)});
+function setFab(r){const k=byRoute[r];const show=r!=='home'&&r!=='products';fab.hidden=!show;epSet(false);if(!show)return;const p=k?P[k]:null;
+ $('#emiBody').innerHTML=calcCompact({amt:p?p.amt:1000000,yrs:p?p.yrs:10,type:p?p.name:'',title:p?p.name+' EMI':'Quick EMI estimate'});bindAll($('#emiBody'))}
 addEventListener('hashchange',render);render();
 }
