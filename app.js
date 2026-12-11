@@ -90,12 +90,12 @@ const disclaimer=`<p class="note" style="max-width:100ch;margin-top:28px">Intere
 /* calculator */
 let cid=0;
 function calcCompact(o={}){const id='c'+(++cid);const a=o.amt||1000000,y=o.yrs||10,r=o.rate||9.5;
- return `<div class="calc" data-calc="${id}" data-amt="${a}" data-yrs="${y}" data-rate="${r}" data-type="${o.type||''}">
- <div class="calc-h"><h3>${o.title||'Quick EMI estimate'}</h3><span class="tiny">Illustrative</span></div>
+ return `<div class="calc${o.hero?' glass':''}" data-calc="${id}" data-amt="${a}" data-yrs="${y}" data-rate="${r}" data-type="${o.type||''}">
+ <div class="calc-h"><h3>${o.title||'Quick EMI estimate'}</h3>${o.hero?'':'<span class="tiny">Illustrative</span>'}</div>
  ${fld('amt','Loan amount')}${fld('rate','Interest rate')}${fld('yrs','Tenure')}
  <div class="emi-box"><span>Estimated monthly EMI<br><span data-o="rl">at 9.5% p.a.</span></span><b data-o="emi">₹0</b></div>
- <div class="btns"><button class="btn ghost sm" data-detail>Calculate in detail</button><button class="btn sm" data-applycalc>Apply now ${A}</button></div>
- <p class="note">Illustrative rate. The actual rate depends on your profile and eligibility.</p></div>`}
+ ${o.hero?`<button class="btn wide" data-detail>Calculate in detail ${A}</button><p class="note">*Illustrative only. Actual rate as per eligibility.</p>`:`<div class="btns"><button class="btn ghost sm" data-detail>Calculate in detail</button><button class="btn sm" data-applycalc>Apply now ${A}</button></div>
+ <p class="note">Illustrative rate. The actual rate depends on your profile and eligibility.</p>`}</div>`}
 function fld(k,label){const m={amt:['300000','10000000','50000','₹3 L','₹1 Cr'],rate:['6','15','0.05','6%','15%'],yrs:['1','20','1','1 yr','20 yrs']}[k];
  const pre=k==='amt'?'₹':'',suf=k==='rate'?'%':k==='yrs'?' yrs':'';
  return `<div class="fld"><div class="fld-top"><label for="${k}${cid}">${label}</label><span class="val">${pre}<input data-v="${k}" inputmode="decimal" aria-label="${label} value" style="--w:${k==='amt'?'9.5ch':k==='rate'?'4.5ch':'2.6ch'}">${suf}</span></div>
@@ -170,12 +170,10 @@ pages.home=()=>{
  const quotes=[['The entire home loan process was incredibly smooth. I uploaded all my documents from my phone and got approval in just 3 days.','Rahul Kumar','Home loan customer, Navi Mumbai'],['As a self-employed professional, I struggled to get home loans from banks. MGHF understood my income profile and offered a transparent deal, no hidden charges.','Sunita Patel','Home Purchase Loan, Pune'],['I took a LAP to expand my small business. The team was professional and responsive. Funds were disbursed within a week of property valuation.','Arvind Mehta','Loan Against Property, Thane']];
  return `
  <section class="hero hero-home"><div class="bgimg" role="img" aria-label="An Indian family standing in front of their contemporary new home at sunrise"></div><div class="wrap">
-  <div><span class="tag" style="background:rgba(255,255,255,.75)">${ic('shield','')}RBI-registered housing finance company</span>
-  <h1 style="margin-top:18px">Buy your home.<span class="g">Build your future.</span></h1>
-  <p class="lead">Home loans for families, first-time buyers and self-employed customers. MGHF keeps the financing journey simple and digital.</p>
-  <div class="btns"><button class="btn" data-apply>Apply now ${A}</button><button class="btn ghost" data-scroll="products" style="background:rgba(255,255,255,.7)">Explore loans</button></div>
-  <div class="hero-points"><span>${ic('mobile')}Digital-first onboarding</span><span>${ic('clock')}Tenure up to 20 years</span><span>${ic('users')}Support at every step</span></div></div>
-  <div>${calcCompact({amt:1000000,yrs:10})}</div></div></section>
+  <div><h1>Buy your home.<span class="g">Build your future.</span></h1>
+  <p class="lead">Grow your business. MGHF keeps the financing journey simple and digital.</p>
+  <div class="btns"><button class="btn" data-apply>Apply now ${A}</button><button class="btn ghost" data-scroll="products">Explore loans</button></div></div>
+  <div>${calcCompact({amt:1000000,yrs:10,hero:1})}</div></div></section>
  <div class="stats"><div class="wrap"><div class="stats-in reveal">
   <div class="stat"><b>28+ yrs</b><span>Years of leadership experience</span></div><div class="stat"><b>100%</b><span>Digital-first onboarding</span></div>
   <div class="stat"><b>20 yrs</b><span>Maximum loan tenure</span></div><div class="stat"><b>RBI-registered</b><span>NBFC-HFC, Certificate of Registration since March 2023</span></div></div></div></div>
