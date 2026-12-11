@@ -140,10 +140,10 @@ function formHTML(type='',amt){const n=++cid;return `<form class="form" novalida
  <div class="f full"><label for="fa${n}">Approx. loan amount</label><select id="fa${n}" name="amount"><option value="">Select an option</option>${AMTS.map((t,i)=>`<option${amt&&amtBucket(amt)===i?' selected':''}>${t}</option>`).join('')}</select></div></div>
  <div class="f"><label class="consent"><input type="checkbox" name="consent"> <span>By submitting your details, you consent to MGHF contacting you via call, SMS or email regarding your loan enquiry.</span></label><p class="msg" style="margin-top:-10px;margin-bottom:12px">Please give consent so we can contact you.</p></div>
  <button class="btn" type="submit">Submit enquiry ${A}</button></form>`}
-function enquiry(type='',cls='bg-sky'){return `<section class="band ${cls}" id="enquiry"><div class="wrap enq"><div class="reveal">
- <span class="tag">Quick enquiry</span><h2 style="margin-top:14px">Ready to apply? We'll guide you through.</h2>
+function enquiry(type='',cls='bg-sky'){return `<section class="band enq-band" id="enquiry"><div class="wrap enq"><div class="reveal">
+ <span class="tag on-dark">Quick enquiry</span><h2 style="margin-top:14px">Ready to apply? We'll guide you through.</h2>
  <p class="lead" style="margin-top:14px">Share your details and a loan advisor will get in touch within 24 hours to help you understand your options and guide you through the process.</p>
- <div style="margin-top:24px">${ticks(['Free consultation with no obligation','Personalised assistance from a loan advisor','Response within 24 business hours','Secure and confidential handling of your information'])}</div>
+ <div style="margin-top:24px">${ticks(['Free consultation with no obligation','Personalised assistance from a loan advisor','Response within 24 business hours','Secure and confidential handling of your information']).replace('class="ticks','class="ticks on-dark')}</div>
  <div class="safety">${ic('shield')}<span>For your safety, MGHF never accepts cash or payments through unofficial channels. <button class="link" data-go="fair-practice-code" style="display:inline-flex">Learn about fraud prevention ${A}</button></span></div></div>
  <div class="reveal">${formHTML(type)}</div></div></section>`}
 function bindForm(f){if(f._b)return;f._b=1;f.addEventListener('submit',e=>{e.preventDefault();let ok=true;const set=(name,bad)=>{const w=f.elements[name].closest('.f');w.classList.toggle('err',bad);if(bad)ok=false};
