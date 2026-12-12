@@ -334,8 +334,8 @@ pages.topup=()=>`
   <p class="note" style="text-align:center">Alternate income documents for informal income earners ${TBC}</p></div></section>
  <section class="band tu-sec"><div class="wrap"><div class="tu-head reveal"><span class="tag">Why choose an MGHF top-up loan?</span><p class="navy">Useful when you need more, and already have a home loan</p></div>
   <div class="tu-why">${[['why3','Additional funds','Over and above your existing home loan'],['why1','Simple process','Your loan and property details are already on record'],['why2','One structured repayment','Additional funds and your loan in one arrangement'],['why0','Balance transfer option','Move your home loan and top up in one application'],['why4','Expert assistance','Support from application to disbursement']].map((w,i)=>`<div class="tu-why-card${i%2?' g':''} reveal"><img src="assets/ic/${w[0]}.png" alt=""><b>${w[1]}</b><span>${w[2]}</span></div>`).join('')}</div></div></section>
- <section class="band tu-sec"><div class="wrap"><div class="tu-head reveal"><span class="tag">Top-up loan vs balance transfer + top-up</span><p>Not sure which option is right for you?</p></div>
-  <div class="reveal tu-cmp-wrap"><table class="tu-cmp"><thead><tr><th></th><th>Top-up on existing home loan</th><th>Balance transfer + top-up</th></tr></thead><tbody>
+ <section class="band tu-sec"><div class="wrap">${head({tag:'Top-up loan vs balance transfer + top-up',t:'Not sure which option is right for you?',center:1})}
+  <div class="reveal" style="overflow-x:auto"><table class="cmp"><thead><tr><th></th><th>Top-up on existing home loan</th><th>Balance transfer + top-up</th></tr></thead><tbody>
   <tr><th>Existing home loan</th><td>Continue with your current loan</td><td>Transfer your existing home loan</td></tr>
   <tr><th>Additional funds</th><td>Yes, subject to eligibility</td><td>Yes, subject to eligibility</td></tr>
   <tr><th>Suitable for</th><td>Existing MGHF home loan customers or eligible existing borrowers</td><td>Borrowers looking to transfer their home loan</td></tr>
