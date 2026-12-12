@@ -257,7 +257,13 @@ pages.hpl=()=>`
 
 /* --- Self-Construction Loan --- */
 pages.sc=()=>`
- ${phero('sc',{sub:'Build your home, your way',lead:'From the first brick to the final detail, building your own home is a journey that\'s personal. MGHF\'s Home Construction Loan helps you take that journey forward with financial support for your construction plans. Build at your own pace and create a space that feels truly yours.',img:'sc_who.jpg',alt:'An unfinished brick home interior under construction',chip:'Tranche-wise disbursement',chipI:'layers',chips:['Loans from ₹3 lakh','Tenure up to 20 years']})}
+ <section class="sc-hero"><img class="sc-hero-img" src="assets/sc_hero.jpg" alt="A home under construction with scaffolding, building plans and coin stacks on a table in front"><div class="wrap">
+  <div class="sc-hero-tx"><div class="crumbs"><button data-go="home">Home</button>${ic('chevR','')}<span>Products</span>${ic('chevR','')}<span aria-current="page">Self-Construction Loan</span></div>
+  <h1>Self-Construction Loan</h1><p class="sub">Build your home, your way</p>
+  <p class="lead">From the first brick to the final detail, building your own home is a journey that's personal. MGHF's Home Construction Loan helps you take that journey forward with financial support for your construction plans. Build at your own pace and create a space that feels truly yours.</p>
+  <div class="btns"><button class="btn grad" data-apply="Self-Construction Loan">Apply now ${A}</button><button class="btn ghost" data-apply>Talk to an expert</button></div>
+  <div class="hero-points"><span>${ic('check')}Loans from ₹3 lakh</span><span>${ic('check')}Tenure up to 20 years</span></div></div></div>
+  <span class="chip-float sc-chip">${ic('layers')}Tranche-wise disbursement</span></section>
  <section class="band"><div class="wrap">${head({tag:'Construction loans for your home',t:'From your own plot to your dream home',split:1,l:'Your home doesn\'t have to start with a ready-made house. If you already have land, you can use a loan to build a house on your own land and turn your plans into a home.'})}
   <p class="muted reveal" style="max-width:80ch;margin-bottom:32px">MGHF's home loan for construction on own plot is made for families who already own the land and need funds to build. Whether you plan to build from scratch, replace a kachha house or buy a plot and build on it, our team can help you choose the right option, with a simple and digital-first application process.</p>
   <h3 class="reveal" style="margin-bottom:18px">What can you finance?</h3>
