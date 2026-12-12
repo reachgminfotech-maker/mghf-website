@@ -235,7 +235,13 @@ pages.about=()=>`
 
 /* --- Home Purchase Loan --- */
 pages.hpl=()=>`
- ${phero('hpl',{sub:'Make your home-buying plans a reality',lead:'Buying a home is a big step, whether it is a brand-new property from a builder or a resale home that already feels right. MGHF offers Home Purchase Loans to help eligible customers finance their new or resale home with a simple, digital-first loan journey.',cta2:'Check your eligibility',img:'hpl_who.jpg',alt:'A couple holding keys in front of their new home',pos:'50% 30%',chip:'New and resale homes',chipI:'key',chips:['Builder and resale purchases','Stage-wise disbursement']})}
+ <section class="sc-hero hpl-hero"><img class="sc-hero-img" src="assets/hpl_hero.jpg" alt="A model house with coin stacks and house keys on a table in a bright living room"><div class="wrap">
+  <div class="sc-hero-tx"><div class="crumbs"><button data-go="home">Home</button>${ic('chevR','')}<span>Products</span>${ic('chevR','')}<span aria-current="page">Home Purchase Loan</span></div>
+  <h1>Home Purchase Loan</h1><p class="sub">Make your home-buying plans a reality</p>
+  <p class="lead">Buying a home is a big step, whether it is a brand-new property from a builder or a resale home that already feels right. MGHF offers Home Purchase Loans to help eligible customers finance their new or resale home with a simple, digital-first loan journey.</p>
+  <div class="btns"><button class="btn grad" data-apply="Home Purchase Loan">Apply now ${A}</button><button class="btn ghost" data-apply>Check your eligibility</button></div>
+  <div class="hero-points"><span>${ic('check')}Builder and resale purchases</span><span>${ic('check')}Stage-wise disbursement</span></div></div></div>
+  <span class="chip-float sc-chip">${ic('key')}New and resale homes</span></section>
  <section class="band tight"><div class="wrap" style="text-align:center"><p class="lead reveal" style="margin:0 auto;font-size:clamp(19px,1.8vw,23px);color:var(--navy);font-weight:600;max-width:62ch">Whether you are looking at new construction home loans for a builder project or a home loan for a second-hand house that is ready to move in, MGHF can guide you from your first EMI estimate to the day you get your keys.</p></div></section>
  <section class="band bg-sky"><div class="wrap">${head({tag:'Home Purchase Loan solutions',t:'Finance your new home with confidence',l:'MGHF offers home financing options for both new and existing residential properties, helping eligible customers take the next step towards homeownership with a simple and convenient loan journey.',center:1})}
   <div style="text-align:center"><div class="tabs" role="tablist" data-tabs="hplt"><button role="tab" aria-selected="true" data-t="0">Purchase from builder</button><button role="tab" aria-selected="false" data-t="1">Resale purchase</button></div></div>

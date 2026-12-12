@@ -752,6 +752,10 @@ footer.site{background:var(--navy3);color:#B7CADA;padding-top:56px;font-size:14.
 .rn-use-im img{width:100%;height:100%;object-fit:cover;display:block}
 @media(max-width:900px){.rn-use{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.rn-list{grid-template-columns:minmax(0,1fr)}}
+.hpl-hero{background:#efeae4}
+.hpl-hero .sc-hero-img{width:128%;max-width:none;object-position:0 100%}
+.hpl-hero::before{background:linear-gradient(90deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,.4) 36%,rgba(255,255,255,0) 55%)}
+@media(max-width:980px){.hpl-hero .sc-hero-img{object-position:45% 100%}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('table.cmp td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
