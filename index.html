@@ -591,7 +591,7 @@ table.cmp tr:last-child>*{border-bottom:0}
 .green{position:relative;overflow:hidden;background:#F4F9EE}
 .green .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .green .im{border-radius:28px;overflow:hidden;aspect-ratio:5/4;box-shadow:var(--sh);position:relative}
-.green .im img{width:100%;height:100%;object-fit:cover}
+.green .im img{width:100%;height:100%;object-fit:cover}@media(min-width:981px){.green .wrap{align-items:stretch}.green .im{aspect-ratio:auto;height:100%;min-height:360px}.green .im img{position:absolute;inset:0}}
 .green .leafbg{position:absolute;right:-60px;top:-40px;width:340px;opacity:.08;color:var(--green)}
 .gpills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:8px}
 .gpills div{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center;padding:14px;border-radius:14px;background:#fff;border:1px solid #DCEBCD;font-weight:600;font-size:14.5px;color:#22384A}
