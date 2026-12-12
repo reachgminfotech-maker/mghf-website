@@ -170,7 +170,7 @@ header.site.scrolled{border-color:var(--line);box-shadow:0 6px 24px -18px rgba(1
 .tu-head p{max-width:62ch;color:#1D3B52;margin:0}
 .tu-head p.navy{color:var(--navy);font-size:17px}
 .tu-sol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.tu-sol-card{border-radius:16px;padding:22px 32px 30px;background:linear-gradient(180deg,#DCEEFB 0%,#F1F7FB 100%)}
+.tu-sol-card{display:flex;flex-direction:column;border-radius:16px;padding:22px 32px 30px;background:linear-gradient(180deg,#DCEEFB 0%,#F1F7FB 100%)}
 .tu-sol-card.g{background:linear-gradient(180deg,#F4FAEE 0%,#DDEFCB 100%)}
 .tu-sol-top{display:flex;align-items:center;gap:16px;margin-bottom:12px}
 .tu-num{font-size:64px;font-weight:600;line-height:1;color:transparent;-webkit-text-stroke:2px var(--navy)}
@@ -221,6 +221,10 @@ header.site.scrolled{border-color:var(--line);box-shadow:0 6px 24px -18px rgba(1
 @media(max-width:980px){.tu-steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:44px}.tu-docs{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:28px}.tu-why-card{flex-basis:calc((100% - 16px)/2)}.tu-split{grid-template-columns:minmax(0,1fr)}.tu-split-im{min-height:280px}.tu-hero-img{width:70%;opacity:.55}}
 @media(max-width:640px){.tu-hero-img{display:none}.tu-hero::before{background:rgba(255,255,255,.7)}.tu-sol,.tu-ss{grid-template-columns:minmax(0,1fr)}.tu-steps{grid-template-columns:minmax(0,1fr)}.tu-docs{grid-template-columns:repeat(2,minmax(0,1fr))}.tu-why-card{flex-basis:100%}.tu-sol-card h3,.tu-sol-card p{margin-left:0}.tu-cmp th,.tu-cmp td{padding:14px}}
 /* top-up subtle details */
+.tu-sol-card .btn{align-self:flex-start;margin:22px 0 0 68px}
+.btn.green{background:var(--green);border-color:var(--green)}.btn.green:hover{background:#346A1B;border-color:#346A1B}
+.tu-sol-card p{flex:1}
+@media(max-width:640px){.tu-sol-card .btn{margin-left:0}}
 .tu-hero .tu-chip{position:absolute;z-index:3;right:96px;bottom:28px;top:auto;left:auto}
 .tu-hero .hero-points{margin-top:22px}
 .tu-sol-card,.tu-why-card,.tu-doc img,.tu-ss>div{transition:transform .25s,box-shadow .25s}
