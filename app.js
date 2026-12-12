@@ -162,7 +162,9 @@ function phero(k,o){const p=P[k];return `<section class="phero"><div class="wrap
  <div class="btns" style="margin-top:28px"><button class="btn" data-apply="${p.name}">${o.cta||'Apply now'} ${A}</button><button class="btn ghost" ${o.cta2go?`data-scroll="${o.cta2go}"`:'data-apply'}>${o.cta2||'Talk to an expert'}</button></div>
  ${o.chips?`<div class="hero-points">${o.chips.map(c=>`<span>${ic('check')}${c}</span>`).join('')}</div>`:''}</div>
  <div class="visual"><div class="photo"><img src="assets/${o.img}" alt="${o.alt}" style="object-position:${o.pos||'center'}"></div>${o.chip?`<span class="chip-float">${ic(o.chipI||'check')}${o.chip}</span>`:''}</div></div></section>`}
-const rateSec=(k,t,body,illus,cls='')=>`<section class="band ${cls}" id="rate"><div class="wrap"><div class="rate-top"><div class="stack reveal"><span class="tag">${t[0]}</span><h2>${t[1]}</h2></div><div class="stack reveal">${body}${illus?`<div class="illus">${ic('info')}<span>${illus}</span></div>`:''}</div></div><div class="reveal">${calcDetail({amt:P[k].amt,yrs:P[k].yrs,type:P[k].name})}</div></div></section>`;
+const rateSec=(k,t,body,illus,cls='')=>{const m=body.match(/^<p class="muted">([\s\S]*?)<\/p>/);const lead=m?m[1]:'';const rest=m?body.slice(m[0].length):body;
+ const cards=[rest?`<div class="rate-card">${/<h4>/.test(rest)?'':`<h4>${ic('info')}Good to know</h4>`}${rest.replace(/<h4>/,`<h4>${ic('calc')}`)}</div>`:'',illus?`<div class="rate-card illus-card"><h4>${ic('rupee')}Example</h4><p>${illus}</p></div>`:''].filter(Boolean);
+ return `<section class="band ${cls}" id="rate"><div class="wrap"><div class="rate-head reveal"><span class="tag">${t[0]}</span><h2>${t[1]}</h2>${lead?`<p>${lead}</p>`:''}</div><div class="reveal">${calcDetail({amt:P[k].amt,yrs:P[k].yrs,type:P[k].name})}</div>${cards.length?`<div class="rate-cards c${cards.length} reveal">${cards.join('')}</div>`:''}</div></section>`};
 
 /* ---------- pages ---------- */
 const pages={};
