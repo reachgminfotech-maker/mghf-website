@@ -316,7 +316,7 @@ pages.hpl=()=>`
 
 /* --- Self-Construction Loan --- */
 pages.sc=()=>`
- <section class="sc-hero"><img class="sc-hero-img" src="assets/hero_sc.webp" alt="A home under construction with scaffolding, with building plans, coin stacks and a wooden model house on a table in front"><div class="wrap">
+ <section class="sc-hero"><img class="sc-hero-img" src="assets/hero_sc.webp?v=2" alt="A home under construction with scaffolding, with building plans, coin stacks and a wooden model house on a table in front"><div class="wrap">
   <div class="sc-hero-tx"><div class="crumbs"><button data-go="home">Home</button>${ic('chevR','')}<span>Products</span>${ic('chevR','')}<span aria-current="page">Self-Construction Loan</span></div>
   <h1>Self-Construction Loan</h1><p class="sub">Build your home, your way</p>
   <p class="lead">From the first brick to the final detail, building your own home is a journey that's personal. MGHF's Home Construction Loan helps you take that journey forward with financial support for your construction plans. Build at your own pace and create a space that feels truly yours.</p>
