@@ -272,7 +272,7 @@ pages['privacy-policy']=()=>`
  </div></section>`;
 /* --- Home Purchase Loan --- */
 pages.hpl=()=>`
- <section class="sc-hero hpl-hero"><img class="sc-hero-img" src="assets/hpl_hero.jpg" alt="A model house with coin stacks and house keys on a table in a bright living room"><div class="wrap">
+ <section class="sc-hero hpl-hero"><img class="sc-hero-img" src="assets/hero_hpl.webp" alt="A model house with coin stacks and house keys on a table in a bright living room"><div class="wrap">
   <div class="sc-hero-tx"><div class="crumbs"><button data-go="home">Home</button>${ic('chevR','')}<span>Products</span>${ic('chevR','')}<span aria-current="page">Home Purchase Loan</span></div>
   <h1>Home Purchase Loan</h1><p class="sub">Make your home-buying plans a reality</p>
   <p class="lead">Buying a home is a big step, whether it is a brand-new property from a builder or a resale home that already feels right. MGHF offers Home Purchase Loans to help eligible customers finance their new or resale home with a simple, digital-first loan journey.</p>
@@ -305,7 +305,7 @@ pages.hpl=()=>`
 
 /* --- Self-Construction Loan --- */
 pages.sc=()=>`
- <section class="sc-hero"><img class="sc-hero-img" src="assets/sc_hero.jpg" alt="A home under construction with scaffolding, building plans and coin stacks on a table in front"><div class="wrap">
+ <section class="sc-hero"><img class="sc-hero-img" src="assets/hero_sc.webp" alt="A home under construction with scaffolding, with building plans, coin stacks and a wooden model house on a table in front"><div class="wrap">
   <div class="sc-hero-tx"><div class="crumbs"><button data-go="home">Home</button>${ic('chevR','')}<span>Products</span>${ic('chevR','')}<span aria-current="page">Self-Construction Loan</span></div>
   <h1>Self-Construction Loan</h1><p class="sub">Build your home, your way</p>
   <p class="lead">From the first brick to the final detail, building your own home is a journey that's personal. MGHF's Home Construction Loan helps you take that journey forward with financial support for your construction plans. Build at your own pace and create a space that feels truly yours.</p>
@@ -334,7 +334,7 @@ pages.sc=()=>`
 
 /* --- Renovation Loan --- */
 pages.reno=()=>`
- <section class="sc-hero reno-hero"><img class="sc-hero-img" src="assets/reno_hero.jpg" alt="A model house, coin stacks, a calculator and a home loan document on a table in a bright living room"><div class="wrap">
+ <section class="sc-hero reno-hero"><img class="sc-hero-img" src="assets/hero_reno.webp" alt="A model house, coin stacks and a renovation loan document on a table in a bright room"><div class="wrap">
   <div class="sc-hero-tx"><div class="crumbs"><button data-go="home">Home</button>${ic('chevR','')}<span>Products</span>${ic('chevR','')}<span aria-current="page">Renovation Loan</span></div>
   <h1>Renovation Loan</h1><p class="sub">Give your existing home the update it needs</p>
   <p class="lead">Give your existing home the changes it needs with a <b>Renovation Loan</b> from Micro Green Housing Finance. Whether it's updating your interiors, improving key spaces or taking care of necessary repairs, the loan can help you manage eligible renovation expenses with suitable financing.</p>
@@ -362,7 +362,7 @@ pages.reno=()=>`
 
 /* --- Loan Against Property --- */
 pages.lap=()=>`
- <section class="sc-hero lap-hero"><img class="sc-hero-img" src="assets/lap_hero.jpg" alt="A model house, a money bag, coins, a calculator and loan papers on a wooden table"><div class="wrap">
+ <section class="sc-hero lap-hero"><img class="sc-hero-img" src="assets/hero_lap.webp" alt="A model house, a loan against property money bag, coins, keys and loan papers on a table"><div class="wrap">
   <div class="sc-hero-tx"><div class="crumbs"><button data-go="home">Home</button>${ic('chevR','')}<span>Products</span>${ic('chevR','')}<span aria-current="page">Loan Against Property</span></div>
   <h1>Loan Against Property</h1><p class="sub">Use your property to meet your financial needs</p>
   <p class="lead">Your property can help you access funds when you need additional financial support. With a Loan Against Property, you can pledge an eligible residential or commercial property as security and use the funds for business needs, expansion, personal expenses or other eligible requirements.</p>
@@ -383,7 +383,7 @@ pages.lap=()=>`
 
 /* --- Top-Up --- */
 pages.topup=()=>`
- <section class="tu-hero"><div class="tu-hero-bg" aria-hidden="true"></div><img class="tu-hero-img" src="assets/v_topup.jpg" alt="A jar of coins with a sapling beside a model house and coin stacks"><div class="wrap">
+ <section class="tu-hero"><img class="tu-hero-img" src="assets/hero_topup.webp" alt="A jar of coins with a sapling beside a wooden model house and rising coin stacks"><div class="wrap">
   <div class="tu-hero-tx"><div class="crumbs"><button data-go="home">Home</button>${ic('chevR','')}<span>Products</span>${ic('chevR','')}<span aria-current="page">Top-Up Home Loan</span></div>
   <h1>Top-Up Home Loan</h1><p class="sub">Get additional funds alongside your existing home loan</p>
   <p class="lead">An existing home loan can also help you meet additional financial needs. With a Top-Up Home Loan, eligible customers can access extra funds over and above their existing home loan, subject to applicable terms and eligibility.</p><div class="btns"><button class="btn grad" data-apply="Top-Up Home Loan">Apply now ${A}</button><button class="btn ghost" data-apply="Top-Up Home Loan">Check your eligibility</button></div><div class="hero-points"><span>${ic('check')}Top-up on existing loan</span><span>${ic('check')}Balance transfer plus top-up</span></div></div></div><span class="chip-float tu-chip">${ic('coins')}Builds on your repayment record</span></section>
