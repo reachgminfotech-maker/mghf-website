@@ -448,8 +448,11 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;bac
 
 .quotes{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/3);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px}
 .quotes::-webkit-scrollbar{display:none}
-.quote{scroll-snap-align:start;background:#fff;border-radius:var(--r);padding:28px;border:1px solid var(--line);display:grid;gap:18px;align-content:space-between}
-.quote svg.q{width:36px;height:36px;color:var(--leaf)}
+.quote{scroll-snap-align:start;background:#fff;border-radius:var(--r);padding:28px;border:1px solid var(--line);display:flex;flex-direction:column;gap:18px;position:relative;overflow:hidden}
+.quote>*{position:relative;z-index:1}
+.quote .qx{position:absolute;z-index:0;right:18px;top:6px;color:#E0F0D0;line-height:0}
+.quote .qx svg{width:120px;height:120px}
+.quote .who{margin-top:auto}
 .quote p{font-size:16.5px;line-height:1.6;color:#22384A}
 .quote .who{border-top:1px solid var(--line);padding-top:14px;font-size:14px}
 .quote .who b{display:block;color:var(--navy)}
