@@ -442,9 +442,10 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;bac
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 .pmay{border-radius:28px;overflow:hidden;position:relative;min-height:380px;display:flex;align-items:center;isolation:isolate;background:#F6F1E7}
-.pmay img{position:absolute;right:0;top:0;height:100%;width:75%;object-fit:cover;object-position:right;z-index:-2}
-.pmay::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#F8F5EE 30%,rgba(248,245,238,.85) 46%,rgba(248,245,238,0) 66%);z-index:-1}
+.pmay img{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;object-position:right bottom;z-index:-2}
+.pmay::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(248,247,242,.92) 0%,rgba(248,247,242,.75) 32%,rgba(248,247,242,0) 52%);z-index:-1}
 .pmay .bd{padding:clamp(28px,4vw,56px);max-width:520px;display:grid;gap:14px}
+@media(min-width:641px) and (max-width:1200px){.pmay::before{background:linear-gradient(90deg,rgba(248,247,242,.95) 0%,rgba(248,247,242,.85) 40%,rgba(248,247,242,0) 62%)}.pmay .bd{max-width:440px}}
 
 .quotes{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/3);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px}
 .quotes::-webkit-scrollbar{display:none}
@@ -696,7 +697,7 @@ footer.site{background:var(--navy3);color:#B7CADA;padding-top:56px;font-size:14.
  .visual{padding:0;display:grid;gap:16px}
  .visual .photo{position:relative;inset:auto;aspect-ratio:4/3}
 
- .pmay img{width:100%;opacity:.35}
+ .pmay{flex-direction:column;align-items:stretch}.pmay img{position:relative;order:2;height:auto;aspect-ratio:3/2;object-position:88% 100%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 22%);mask-image:linear-gradient(180deg,transparent 0,#000 22%)}.pmay::before{display:none}
  .ab-collage{min-height:340px}.ab-collage .a{inset:0 0 50px 30px}
  .f-top{grid-template-columns:minmax(0,1fr)}
  .stats-in{grid-template-columns:minmax(0,1fr)}.stat{border-left:0!important;border-top:1px solid var(--line)}.stat:first-child{border-top:0}
