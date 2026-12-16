@@ -73,7 +73,7 @@ const byRoute=Object.fromEntries(KEYS.map(k=>[P[k].r,k]));
 /* placeholder pages */
 const PH={'e-mandate':'E-Mandate','pmay':'PMAY 2.0','customers':'Customers','blogs':'Blogs','partner':'Partner with MGHF',
  'track-loan':'Track loan','careers':'Careers','secured-business-loan':'Secured business loan','fair-practice-code':'Fair practice code','grievance-redressal':'Grievance redressal',
- 'mitc':'MITC','kyc-aml-policy':'KYC / AML policy','regulatory-disclosure':'Regulatory disclosure','privacy-policy':'Privacy policy','terms':'Terms and conditions','terms-of-use':'Terms of use','sitemap':'Sitemap','branch-locator':'Branch locator'};
+ 'mitc':'MITC','kyc-aml-policy':'KYC / AML policy','regulatory-disclosure':'Regulatory disclosure','privacy-policy':'Privacy policy','terms':'Terms and conditions','terms-of-use':'Terms of use','sitemap':'Sitemap','branch-locator':'Branch Locator'};
 
 /* ---------- shared blocks ---------- */
 const head=(o)=>`<div class="head${o.center?' center':''}${o.split?' split':''} reveal">${o.split?'<div class="stack">':''}${o.tag?`<span class="tag${o.dark?' on-dark':''}">${o.tag}</span>`:''}<h2>${o.t}</h2>${o.split?'</div>':''}${o.l?`<p class="lead"${o.dark?' style="color:#BCD0E0"':''}>${o.l}</p>`:''}</div>`;
@@ -271,7 +271,7 @@ pages['grievance-redressal']=()=>`
   <div class="lg-help reveal"><div>${icb('doc',1)}<div><b>Flow of complaint mechanism</b><span>The grievance redressal and escalation flowchart (PDF).</span></div></div><div class="btns"><a class="btn sm" href="https://microgreenhf.com/wp-content/uploads/2026/09/FLOWCHART-GRIEVANCE-REDRESSAL-AND-ESCALATION-MECHANISM.pdf" target="_blank" rel="noopener">Flow of complaint mechanism ${A}</a></div></div>
  </div></section>`;
 pages['grievance-redressal-mechanism']=pages['grievance-redressal'];
-/* --- Branch locator (content from microgreenhf.com/reach-us-2) --- */
+/* --- Branch Locator (content from microgreenhf.com/reach-us-2) --- */
 const HO=['Head Office','Mumbai','Micro Green Housing Finance Private Limited, Unit Nos. A401 to A404, A Wing, 4th Floor, Bonanza, Sahar Plaza Complex, Mathuradas Vasanji Road, Andheri (East), Mumbai – 400059'];
 const BR=[
 ['Pune','Pune','Office/Unit No. O-356A, 3rd Floor, Boulevard Part of Towers Phase I, Pune Station Road, Village Ghorpadi, Pune, Maharashtra – 411001'],
@@ -302,7 +302,7 @@ const dirUrl=a=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComp
 const mapUrl=a=>'https://maps.google.com/maps?q='+encodeURIComponent(a)+'&t=m&z=15&output=embed&iwloc=near';
 const BLL=[['Head Office','Mumbai',HO[2],1],...BR.map(b=>[b[0],b[1],b[2],0])];
 const blCard=(b,i)=>`<article class="bl-card${b[3]?' ho':''}${i===0?' on':''}" data-i="${i}" data-q="${(b[0]+' '+b[2]+' '+(REGN[b[1]]||'')).toLowerCase()}" data-r="${b[1]}"><button class="bl-pick" data-blpick="${i}" aria-label="Show ${b[0]}${b[3]?'':' branch'} on the map"></button><div class="bl-card-h"><span class="bl-pin">${ic('pin')}</span><div><h3>${b[0]}${b[3]?'':' branch'}</h3><span class="bl-reg">${b[3]?'Mumbai':REGN[b[1]]}</span></div></div><p>${b[2]}</p><div class="bl-act"><a class="btn sm" href="${dirUrl(b[2])}" target="_blank" rel="noopener">Get directions ${A}</a><a class="btn ghost sm" href="tel:18008905969">Call</a></div></article>`;
-pages['branch-locator']=()=>`<section class="lg-hero"><div class="wrap reveal"><div class="crumbs"><button data-go="home">Home</button>${ic('chevR','')}<span aria-current="page">Branch locator</span></div>
+pages['branch-locator']=()=>`<section class="lg-hero"><div class="wrap reveal"><div class="crumbs"><button data-go="home">Home</button>${ic('chevR','')}<span aria-current="page">Branch Locator</span></div>
   <h1>Find an MGHF branch near you</h1><p class="lead">Visit any of our ${BR.length} branches across Maharashtra for help with your home loan, from application to disbursement.</p>
   <div class="lg-meta"><span>${ic('pin')}${BR.length} branches in Maharashtra</span><span>${ic('phone')}1800-890-5969 (toll free)</span><span>${ic('info')}Mon to Sat, 9.30 am to 6.30 pm</span></div></div></section>
  <section class="band tu-sec" id="blRoot"><div class="wrap">
@@ -486,7 +486,7 @@ function phPage(slug){const name=PH[slug]||'Page';let extra='';
 
 /* ---------- chrome ---------- */
 const PARTNER=[['become-a-partner','Become a Partner'],['empanel-your-project','Empanel Your Project']];
-const NAV=[['home','Home'],['about','About Us'],['products','Products'],['pmay','PMAY 2.0'],['blogs','Blogs'],['branch-locator','Branch locator'],['partner','Partner']];
+const NAV=[['home','Home'],['about','About Us'],['products','Products'],['pmay','PMAY 2.0'],['blogs','Blogs'],['branch-locator','Branch Locator'],['partner','Partner']];
 const $=s=>document.querySelector(s);
 $('#menu').innerHTML=NAV.map(n=>n[0]==='products'?`<button id="prodBtn" aria-expanded="false" aria-controls="mega" data-nav="products">Products ${ic('chev','chev')}</button>`:n[0]==='partner'?`<div class="pdrop"><button id="partBtn" aria-expanded="false" aria-controls="partMenu" data-nav="partner">Partner ${ic('chev','chev')}</button><div class="pdrop-menu" id="partMenu">${PARTNER.map(x=>`<a href="#${x[0]}">${x[1]}</a>`).join('')}</div></div>`:`<a href="#${n[0]}" data-nav="${n[0]}">${n[1]}</a>`).join('');
 $('#mega').innerHTML=`<div class="wrap"><div class="mega-head"><p>Loan products</p></div><div class="mega-list">${KEYS.map(k=>`<button class="mega-card" data-go="${P[k].r}"><span class="mph"><img src="assets/${P[k].img}" alt="" ></span><span class="bd"><b>${P[k].name}</b><span class="d">${P[k].d}</span><span class="go">Explore ${A}</span></span></button>`).join('')}</div>
@@ -498,7 +498,7 @@ const flist=(a)=>`<ul>${a.map(x=>`<li><button ${x[1]==='apply'?'data-apply':x[1]
 $('#footer').innerHTML=`<div class="wrap"><div class="f-follow"><b>Follow us on</b><div class="social" aria-label="Follow us on">${Object.entries(SOC).map(([k,v])=>`<span title="${v[0]} (link to be added)" aria-label="${v[0]}"><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="${v[1]}"/></svg></span>`).join('')}</div></div><div class="f-top"><div class="f-brand"><img src="assets/logo_white.svg" alt="Micro-Green Housing Finance"><p>We are committed to democratizing and digitising housing finance for underserved communities across India, with a focus on sustainable and eco-friendly construction.</p>
  <div class="f-contact"><div>${ic('pin')}<span><b>Registered office</b><br>Micro Green Housing Finance Private Limited<br>Unit Nos. A401 To A404, A Wing, 4th Floor, Bonanza, Sahar Plaza Complex, Mathuradas Vasanji Road, Andheri (East), Mumbai – 400059</span></div><div>${ic('phone')}<span><a href="tel:18008905969"><b>${PHONE}</b></a> (toll free)</span></div><div>${ic('mail')}<span><a href="mailto:customercare@microgreenhf.com">customercare@microgreenhf.com</a></span></div></div>
 </div>
- <div><h4>Quick links</h4>${flist([['About MGHF','about'],['Apply for loan','apply'],['EMI calculator','calc'],['Track loan','track-loan'],['Become a Partner','become-a-partner'],['Empanel Your Project','empanel-your-project'],['PMAY 2.0','pmay'],['Branch locator','branch-locator'],['Careers','careers']])}</div>
+ <div><h4>Quick links</h4>${flist([['About MGHF','about'],['Apply for loan','apply'],['EMI calculator','calc'],['Track loan','track-loan'],['Become a Partner','become-a-partner'],['Empanel Your Project','empanel-your-project'],['PMAY 2.0','pmay'],['Branch Locator','branch-locator'],['Careers','careers']])}</div>
  <div><h4>Products</h4>${flist(KEYS.map(k=>[P[k].name,P[k].r]))}</div>
  <div><h4>Resources</h4>${flist([['Fair Practice Code','fair-practice-code'],['Grievance Redressal','grievance-redressal'],['MITC','mitc'],['KYC / AML Policy','kyc-aml-policy'],['Regulatory Disclosure','regulatory-disclosure'],['Privacy Policy','privacy-policy'],['Terms & Conditions','terms-and-conditions']])}</div></div>
  <div class="f-bot"><span>CIN: U65999MH2022PTC378239 &nbsp;|&nbsp; GSTIN: 27AAPCM5395J1ZO &nbsp;|&nbsp; Registered with NHB</span><span>© 2026 Micro Green Housing Finance Pvt. Ltd. All rights reserved.</span></div>
