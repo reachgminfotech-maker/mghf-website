@@ -567,7 +567,7 @@ function render(){let r=(location.hash||'#home').slice(1)||'home';if(r==='produc
  const app=$('#app');let html,navKey=r;
  let anchor=null;if(r==='become-a-partner'||r==='empanel-your-project'){anchor=r;r='partner';navKey='partner'}
  if(pages[r])html=pages[r]();else if(byRoute[r]){html=pages[byRoute[r]]();navKey='products'}else if(PH[r])html=phPage(r);else{html=pages.home();navKey='home'}
- app.innerHTML=html;document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('on',a.dataset.nav===navKey));
+ app.innerHTML=html;app.dataset.page=r;document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('on',a.dataset.nav===navKey));
  document.title='MGHF · '+(byRoute[r]?P[byRoute[r]].name:PH[r]||TITLES[r]||'Home');
  if(document.getElementById('pxPanel'))setPx('hpl');
  bindAll(app);if(document.getElementById('blRoot'))initBL();if(typeof setFab==='function')setFab(r);scrollTo({top:0,behavior:'instant'});if(anchor){const el=document.getElementById(anchor);if(el){el.classList.add('in');setTimeout(()=>el.scrollIntoView({behavior:'smooth',block:'start'}),60)}}}

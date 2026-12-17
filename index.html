@@ -38,6 +38,7 @@ p{margin:0}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
 .band{padding:clamp(56px,7vw,104px) 0}
 .band.tight{padding:clamp(40px,5vw,72px) 0}
+#app[data-page="about"]>section.band:not(.bg-sky):not(.green)+section.band:not(.bg-sky):not(.green){padding-top:0}
 .bg-sky{background:var(--sky)}.bg-mint{background:var(--mint)}.bg-off{background:var(--off)}.bg-soft{background:var(--gradSoft)}
 .bg-navy{background:var(--navy);color:#DCE8F2}.bg-navy h2,.bg-navy h3,.bg-navy h4{color:#fff}
 .grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
