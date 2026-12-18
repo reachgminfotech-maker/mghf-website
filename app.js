@@ -492,7 +492,7 @@ pages.topup=()=>`
 /* --- PMAY 2.0 page --- */
 const PMC=[['EWS','Economically weaker section','Up to ₹3 lakh',0,3],['LIG','Low income group','₹3 lakh to ₹6 lakh',3,6],['MIG-I','Middle income group I','₹6 lakh to ₹9 lakh',6,9],['MIG-II','Middle income group II','₹9 lakh to ₹12 lakh',9,12]];
 pages.pmay=()=>`
- <section class="tu-hero pm-hero"><img class="tu-hero-img" src="assets/pmay.webp" alt="A family looking at new homes while a hand holds a small model house"><div class="wrap">
+ <section class="tu-hero pm-hero"><img class="tu-hero-img" src="assets/hero_pmay.webp" alt="A smiling family at a table with a model house and building plans"><div class="wrap">
   <div class="tu-hero-tx"><div class="crumbs"><button data-go="home">Home</button>${ic('chevR','')}<span aria-current="page">PMAY 2.0</span></div>
   <h1>Pradhan Mantri Awas Yojana (PMAY) – U 2.0</h1>
   <p class="lead">PMAY-Urban 2.0 offers a subsidy of up to ₹1.80 lakh on your home loan interest, significantly reducing your financial burden.</p>
@@ -514,7 +514,7 @@ pages.pmay=()=>`
    <div class="pm-res" aria-live="polite"><span class="pm-res-k">Your result</span><div class="pm-res-cat" id="pmCat"></div><ul class="pm-res-l" id="pmList"></ul><p class="pm-res-v" id="pmVerdict"></p><div class="btns"><button class="btn" data-apply>Talk to an expert ${A}</button><button class="btn ghost" data-go="branch-locator">Find a branch</button></div><p class="note">This is an indicative check based on the criteria above, not an approval. Final eligibility and subsidy are subject to PMAY-U 2.0 guidelines and verification.</p></div>
   </div></div></section>
  <section class="band tu-sec"><div class="wrap">${tuHead('Key features','What you can use a PMAY 2.0 loan for','Loan can be availed for:')}
-  <div class="pm-uses">${[['need_buy.jpg','Purchase of a house','A family receiving the keys to a new home'],['sc_who.jpg','Construction on your plot','A house under construction on a plot'],['hpl_builder2.webp','Purchase in a co-op society','An apartment building'],['need_improve2.webp','Repair or extension of a house','A family planning home improvements']].map(u=>`<div class="pm-use reveal"><img src="assets/${u[0]}" alt="${u[2]}" loading="lazy"><b>${u[1]}</b></div>`).join('')}</div>
+  <div class="pm-uses">${[['pmu_buy.webp','Purchase of a house','A hand holding the keys to a new home'],['pmu_build.webp','Construction on your plot','A brick house under construction on a plot'],['pmu_coop.webp','Purchase in a co-op society','Hands passing a model apartment building'],['pmu_repair.webp','Repair or extension of a house','A couple reviewing papers beside a model house']].map(u=>`<div class="pm-use reveal"><img src="assets/${u[0]}" alt="${u[2]}" loading="lazy"><b>${u[1]}</b></div>`).join('')}</div>
   <div class="pm-ben"><div class="hl reveal"><small>Interest subsidy</small><div class="big">₹1.80<em>lakh</em></div><p>Up to ₹1.80 lakh subsidy on your home loan interest, significantly reducing your financial burden.</p></div>
   <div class="c reveal"><span class="wa-ic">${wic('tenure')}</span><h3>Attractive interest rates</h3><p>CIBIL score linked rates. Contact your nearest branch for the best rate.</p></div>
   <div class="c reveal"><span class="wa-ic g">${wic('expert')}</span><h3>Who can apply</h3><p>The benefit of the scheme is open to:</p><div class="chips"><span>Salaried</span><span>Professionals</span><span>Business class</span></div></div></div></div></div></section>
