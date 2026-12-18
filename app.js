@@ -515,7 +515,9 @@ pages.pmay=()=>`
   </div></div></section>
  <section class="band tu-sec"><div class="wrap">${tuHead('Key features','What you can use a PMAY 2.0 loan for','Loan can be availed for:')}
   <div class="pm-uses">${[['need_buy.jpg','Purchase of a house','A family receiving the keys to a new home'],['sc_who.jpg','Construction on your plot','A house under construction on a plot'],['hpl_builder2.webp','Purchase in a co-op society','An apartment building'],['need_improve2.webp','Repair or extension of a house','A family planning home improvements']].map(u=>`<div class="pm-use reveal"><img src="assets/${u[0]}" alt="${u[2]}" loading="lazy"><b>${u[1]}</b></div>`).join('')}</div>
-  <div class="pm-feat reveal">${[['amount','Interest subsidy of up to ₹1.80 lakh on your home loan, significantly reducing your financial burden'],['tenure','Attractive interest rates'],['expert','Salaried, professionals and business class can avail the benefit of the scheme']].map(f=>`<div><span class="pm-fi">${wic(f[0])}</span><p>${f[1]}</p></div>`).join('')}</div></div></section>
+  <div class="pm-ben"><div class="hl reveal"><small>Interest subsidy</small><div class="big">₹1.80<em>lakh</em></div><p>Up to ₹1.80 lakh subsidy on your home loan interest, significantly reducing your financial burden.</p></div>
+  <div class="c reveal"><span class="wa-ic">${wic('tenure')}</span><h3>Attractive interest rates</h3><p>CIBIL score linked rates. Contact your nearest branch for the best rate.</p></div>
+  <div class="c reveal"><span class="wa-ic g">${wic('expert')}</span><h3>Who can apply</h3><p>The benefit of the scheme is open to:</p><div class="chips"><span>Salaried</span><span>Professionals</span><span>Business class</span></div></div></div></div></div></section>
  <section class="band tu-sec bg-off"><div class="wrap">${tuHead('Loan details','Amount, interest and repayment')}
   <div class="pm-det">
    <div class="pm-det-c reveal"><span class="pm-n">01</span><h3>Loan amount</h3><p class="pm-big">Up to ₹25 lakh</p><p>Urban: maximum amount of Rs. 25 lakhs</p></div>

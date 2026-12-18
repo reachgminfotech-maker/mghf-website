@@ -914,6 +914,21 @@ footer.site{background:var(--navy3);color:#B7CADA;padding-top:56px;font-size:14.
 @media(min-width:981px) and (max-width:1300px){.sc-hero-img,.tu-hero-img{object-position:82% 100%}.sc-hero-tx,.tu-hero-tx{max-width:470px}}
 
 /* PMAY 2.0 */
+.pm-ben{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:16px;margin-top:22px}
+.pm-ben>div{border-radius:20px;padding:28px;display:grid;gap:12px;align-content:start;position:relative;overflow:hidden}
+.pm-ben .hl{background:linear-gradient(140deg,#0F4775 0%,#0A3558 60%,#1B5E3A 140%);color:#fff}
+.pm-ben .hl::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(166,217,143,.35),transparent 70%)}
+.pm-ben .hl small{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#A6D9D0}
+.pm-ben .hl .big{font-size:46px;font-weight:800;line-height:1;color:#fff}
+.pm-ben .hl .big em{font-style:normal;font-size:20px;font-weight:700;color:#CDEBA8;margin-left:4px}
+.pm-ben .hl p{color:#D5E5F1;font-size:15.5px;line-height:1.55;max-width:36ch}
+.pm-ben .c{background:#fff;border:1px solid var(--line);box-shadow:var(--sh)}
+.pm-ben .c h3{font-size:19px;color:var(--navy)}
+.pm-ben .c p{color:#33495B;font-size:15px;line-height:1.55}
+.pm-ben .chips{display:flex;flex-wrap:wrap;gap:8px}
+.pm-ben .chips span{background:var(--mint);color:var(--green);font-weight:700;font-size:13.5px;border-radius:999px;padding:7px 14px}
+@media(max-width:980px){.pm-ben{grid-template-columns:1fr}}
+
 .pm-hero{min-height:clamp(440px,33.4vw,600px)}
 .pm-hero .tu-hero-img{object-position:100% 60%}
 @media (min-width:981px){.pm-hero .tu-hero-tx{max-width:470px;padding-bottom:72px}}
@@ -985,11 +1000,8 @@ footer.site{background:var(--navy3);color:#B7CADA;padding-top:56px;font-size:14.
 .pm-use:hover img{transform:scale(1.05)}
 .pm-use::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,53,88,0) 45%,rgba(10,53,88,.85))}
 .pm-use b{position:absolute;left:18px;right:18px;bottom:16px;z-index:1;color:#fff;font-size:17px;line-height:1.3}
-.pm-feat{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px;background:var(--mint);border-radius:var(--r);padding:22px}
-.pm-feat>div{display:flex;gap:14px;align-items:flex-start}
-.pm-fi{flex:none;width:40px;height:40px;border-radius:12px;background:#fff;color:var(--green);display:grid;place-items:center}
+.pm-fi-unused{flex:none;width:40px;height:40px;border-radius:12px;background:#fff;color:var(--green);display:grid;place-items:center}
 .pm-fi svg{width:22px;height:22px}
-.pm-feat p{color:var(--navy);font-weight:600;font-size:15px;line-height:1.5}
 .pm-det{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .pm-det-c{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px;display:grid;gap:10px;align-content:start}
 .pm-n{font-weight:800;font-size:14px;color:var(--leaf)}
@@ -1000,7 +1012,7 @@ footer.site{background:var(--navy3);color:#B7CADA;padding-top:56px;font-size:14.
 .pm-ul{margin:0;padding-left:18px;display:grid;gap:10px;color:#33495B;font-size:15px;line-height:1.55}
 .pm-ul b{color:var(--navy)}
 @media (max-width:1100px){.pm-stats,.pm-cats{grid-template-columns:repeat(2,1fr)}.pm-uses{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:980px){.pm-stats-band{margin-top:20px}.pm-check{grid-template-columns:1fr}.pm-crit,.pm-det,.pm-feat{grid-template-columns:1fr}}
+@media (max-width:980px){.pm-stats-band{margin-top:20px}.pm-check{grid-template-columns:1fr}.pm-crit,.pm-det{grid-template-columns:1fr}}
 @media (max-width:560px){.pm-stats{grid-template-columns:1fr 1fr;gap:10px}.pm-stat{flex-direction:column;align-items:flex-start;padding:16px;gap:10px}.pm-cats{grid-template-columns:1fr 1fr;gap:10px}.pm-cat{padding:16px}.pm-use b{font-size:15px;left:12px;right:12px;bottom:12px}.pm-uses{gap:10px}.pm-rv output{min-width:96px;font-size:15px}.pm-scale{padding-right:112px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('table.cmp td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
