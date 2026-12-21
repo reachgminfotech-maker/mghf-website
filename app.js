@@ -598,7 +598,7 @@ $('#footer').innerHTML=`<div class="wrap"><div class="f-follow"><b>Follow us on<
  <div><h4>Quick links</h4>${flist([['About MGHF','about'],['Apply for loan','apply'],['EMI calculator','calc'],['Track loan','track-loan'],['Become a Partner','become-a-partner'],['Empanel Your Project','empanel-your-project'],['PMAY 2.0','pmay'],['Branch Locator','branch-locator'],['Careers','careers']])}</div>
  <div><h4>Products</h4>${flist(KEYS.map(k=>[P[k].name,P[k].r]))}</div>
  <div><h4>Resources</h4>${flist([['Fair Practice Code','fair-practice-code'],['Grievance Redressal','grievance-redressal'],['MITC','mitc'],['KYC / AML Policy','kyc-aml-policy'],['Regulatory Disclosure','regulatory-disclosure'],['Privacy Policy','privacy-policy'],['Terms & Conditions','terms-and-conditions']])}</div></div>
- <div class="f-fraud" role="note">${ic('shield')}<span><b>Beware of fraud!</b> MGHF never accepts cash or requests payments through unofficial channels. <button data-go="fair-practice-code">Learn more</button></span></div>
+ <div class="f-fraud" role="note">${ic('shield')}<span><b>Beware of fraud!</b> MGHF never accepts cash or requests payments through unofficial channels.</span></div>
  <div class="f-bot"><span>CIN: U65999MH2022PTC378239 &nbsp;|&nbsp; GSTIN: 27AAPCM5395J1ZO &nbsp;|&nbsp; Registered with NHB</span><span>© 2026 Micro Green Housing Finance Pvt. Ltd. All rights reserved.</span></div>
  <p class="f-disc"><span class="proto">${ic('info').replace('<svg class=""','<svg style="width:14px;height:14px" class=""')}Design prototype</span> Interest rates and EMIs shown are illustrative. Items marked "To be confirmed" await MGHF confirmation. Forms do not send data.</p></div>`;
 
