@@ -369,7 +369,7 @@ function bindTrack(f){if(f._b)return;f._b=1;f.addEventListener('submit',e=>{e.pr
  f.addEventListener('input',e=>e.target.closest('.f')?.classList.remove('err'));
  f.elements.mobile.addEventListener('input',e=>{e.target.value=e.target.value.replace(/\D/g,'').slice(0,10)})}
 pages['privacy-policy']=()=>`
- <section class="tu-hero lg-imghero"><img class="tu-hero-img" src="assets/hero_privacy.webp" alt="A padlock in front of a model house on a wooden table"><div class="wrap"><div class="tu-hero-tx reveal"><div class="crumbs"><button data-go="home">Home</button>${ic('chevR','')}<span>Resources</span>${ic('chevR','')}<span aria-current="page">Privacy policy</span></div>
+ <section class="tu-hero lg-imghero lg-terms"><img class="tu-hero-img" src="assets/hero_privacy2.webp" alt="Open hands holding a shield with a check mark"><div class="wrap"><div class="tu-hero-tx reveal"><div class="crumbs"><button data-go="home">Home</button>${ic('chevR','')}<span>Resources</span>${ic('chevR','')}<span aria-current="page">Privacy policy</span></div>
   <h1>Privacy policy</h1><p class="lead">How MGHF collects and uses information shared through this website.</p></div></div></section>
  <section class="band tu-sec"><div class="wrap lg-single">
   <div class="lg-intro reveal"><p>${PP.intro}</p><ul class="lg-list">${PP.sub.map(x=>`<li>${x}</li>`).join('')}</ul></div>
